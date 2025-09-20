@@ -135,6 +135,8 @@ export default function NFTContractForm({ contractAddress }: NFTContractFormProp
             setLastMintedTokenId(`TokenID: ${intTokenIdFromReceipt}`)
         }
     }, [isBakeConfirmed, bakeCakeHash])
+    
+    console.log("dataFromBakeReceipt:", dataFromBakeReceipt)
 
     // Helper function for button content
     function getBakeCakeButtonContent() {
